@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse String</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            color: #2d3748;
+            margin-bottom: 8px;
+        }
+
+        p.subtitle {
+            font-size: 0.9rem;
+            color: #718096;
+            margin-bottom: 28px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input[type="text"]:focus {
+            border-color: #667eea;
+        }
+
+        button {
+            display: none;
+            margin-top: 16px;
+            width: 100%;
+            padding: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #667eea;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s, opacity 0.3s;
+            opacity: 0;
+        }
+
+        button.visible {
+            display: block;
+            opacity: 1;
+        }
+
+        button:hover {
+            background-color: #5a67d8;
+        }
+
+        .result-box {
+            margin-top: 24px;
+            padding: 16px;
+            background-color: #edf2ff;
+            border-radius: 8px;
+            min-height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .result-box p {
+            font-size: 1.1rem;
+            color: #2d3748;
+            word-break: break-all;
+        }
+
+        .result-box p.warning {
+            color: #c05621;
+            font-size: 0.95rem;
+        }
+
+        .result-box p.placeholder {
+            color: #a0aec0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Reverse String</h1>
+        <p class="subtitle">Ingresa un texto y obtén su versión invertida</p>
+
+        <input type="text" id="inputText" placeholder="Ej: AI4Devs" />
+        <button id="btnReverse">Invertir</button>
+
+        <div class="result-box">
+            <p class="placeholder" id="resultText">El resultado aparecerá aquí</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
